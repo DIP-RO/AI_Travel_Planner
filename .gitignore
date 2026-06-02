@@ -2,7 +2,6 @@
 .venv/
 __pycache__/
 *.pyc
-travel_demo.db
 node_modules/
 .next/
 frontend/node_modules/
